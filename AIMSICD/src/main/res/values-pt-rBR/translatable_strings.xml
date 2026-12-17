@@ -120,7 +120,7 @@ Frequência atual: %s</string>
     <string name="open_cell_id_button_ok">OK</string>
     <string name="pref_notification_vibrate_enable_title">Habilitar vibração</string>
     <string name="pref_notification_vibrate_enable_summary">Vibrar quando notificações forem alteradas</string>
-    <string name="notification_vibrate_idle">Idle</string>
+    <string name="notification_vibrate_idle">Inativo</string>
     <string name="notification_vibrate_ok">OK</string>
     <string name="notification_vibrate_medium">Médio</string>
     <string name="notification_vibrate_danger">Perigo</string>
@@ -286,4 +286,6 @@ Frequência atual: %s</string>
     <string name="at_command_title">Interface de comandos AT</string>
     <string name="help_main_acd">Mostrar uma comparação detalhada da célula conectada atualmente com os dados, caso encontrados, no OpenCellID e destaque as diferenças.</string>
     <string name="help_main_database_viewer">Mostrar as diferentes tabelas do BD que temos.</string>
+    <string name="ui_icon_sense">Senso</string>
+    <string name="typemwi_data">Mensagem esperando indicador detectado!\nDetalhes: Veja o Database Viewer.</string>
 </resources>
